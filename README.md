@@ -1,4 +1,4 @@
-# 🏢 Réseau d'entreprise haute disponibilité — VLAN, HSRP, EtherChannel, sécurité d'accès
+# 🏢 Réseau d'entreprise haute disponibilité — VLAN, HSRP, RSTP, DHCP, EtherChannel, sécurité d'accès
 
 ![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?logo=cisco&logoColor=white)
 ![Topologie](https://img.shields.io/badge/Topologie-3%20couches-blue)
