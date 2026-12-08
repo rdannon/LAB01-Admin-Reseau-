@@ -475,6 +475,7 @@ Depuis un PC09 du VLAN 10 vers  PC10 du VLAN 20 puis du PC11 VLAN 30.
      (laisse tourner pendant la coupure de D1, puis capture l'écran)
      Fichier : images/32-ping-continu-bascule.png -->
 ![Ping continu pendant la bascule](images/32-ping-continu-bascule.png)
+
 <img width="940" height="495" alt="Capture d&#39;écran 2026-12-08 113853" src="https://github.com/user-attachments/assets/364627c6-20d3-46a5-a13f-8d40579e3a8b" />
 
 
@@ -483,6 +484,7 @@ Depuis un PC09 du VLAN 10 vers  PC10 du VLAN 20 puis du PC11 VLAN 30.
      Commande : show standby brief
      Fichier : images/33-d2-standby-apres-panne.png -->
 ![D2 devient Active](images/33-d2-standby-apres-panne.png)
+
 <img width="750" height="233" alt="Capture d&#39;écran 2026-12-08 113933" src="https://github.com/user-attachments/assets/384ec09b-8dd7-4c3a-8e8f-d6bce5aafd2b" />
 
 
@@ -495,6 +497,7 @@ Une fois D1 rétabli, il reprend automatiquement le rôle Active grâce à `pree
      Commande : show standby brief
      Fichier : images/34-d1-preempt-retour.png -->
 ![D1 reprend la main](images/34-d1-preempt-retour.png)
+
 <img width="926" height="228" alt="Capture d&#39;écran 2026-12-08 114016" src="https://github.com/user-attachments/assets/05720c61-c355-4a1c-a75b-2d394ddfeaf2" />
 
 ### Démonstation en vidéo 
@@ -522,7 +525,7 @@ Un troisième appareil (MAC différente) est branché sur un port d'accès déj�
 
 | Test | Résultat attendu | Statut |
 |---|---|---|
-| Inter-VLAN RH / Compta / IT | Ping réussi | ✅ |
+| Inter-VLAN RH / Account / IT | Ping réussi | ✅ |
 | Accès au serveur FTP | Ping réussi | ✅ |
 | Bascule HSRP (panne de D1) | D2 prend le relais, reprise du trafic | ✅ |
 | Retour de D1 (preempt) | D1 reprend le rôle Active | ✅ |
